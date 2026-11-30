@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/ringsizeconverter?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [size] (required) - The ring size to convert
+/// * [size] (required) - The ring size to convert. Numbers accept decimals and fractions (6.5, 6 1/2, 6½); UK and AU letters accept half sizes (N½, N 1/2)
 /// * [from] (required) - Source region
 class RingsizeconverterClient {
   final String apiKey;
