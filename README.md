@@ -219,9 +219,9 @@ A real response from the Ring Size Converter API:
       "circumference_mm": 54.3,
       "us": 7,
       "uk": "N",
-      "eu": 52,
-      "jp": 17,
-      "ch": -22,
+      "eu": 54,
+      "jp": 14,
+      "ch": 14,
       "au": "N"
     },
     "note": "Sizes are approximate. For accurate sizing, visit a jeweler."
